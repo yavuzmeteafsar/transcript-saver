@@ -70,7 +70,7 @@ The popup tells you what to do when there's nothing to save yet.
 
 ## Installation
 
-1. Download `transcript-saver-v1.0.0.zip` from the [latest release](../../releases/latest) and unzip it.
+1. Download `transcript-saver-v1.0.1.zip` from the [latest release](../../releases/latest) and unzip it.
 2. Open `chrome://extensions` in Chrome.
 3. Turn on **Developer mode** (top right).
 4. Click **Load unpacked** and select the unzipped `transcript-saver` folder.
@@ -102,7 +102,7 @@ In AI mode, paragraph breaks are placed at the most likely sentence boundary nea
 
 ## Privacy
 
-Transcript Saver collects nothing. It has no server and sends no analytics. Your settings (interface language, preferred caption languages, format, AI mode, appearance) are stored only in your browser.
+Transcript Saver collects nothing. It has no server and sends no analytics. Your settings (interface language, preferred caption languages, format, AI mode, appearance) are stored only in your browser. Full policy: [Privacy Policy](https://yavuzmeteafsar.github.io/transcript-saver/privacy.html).
 
 ## Troubleshooting
 
@@ -178,7 +178,7 @@ Kaydedilecek bir şey yoksa pencere ne yapman gerektiğini söyler.
 
 ### Kurulum
 
-1. [Son sürüm](../../releases/latest) sayfasından `transcript-saver-v1.0.0.zip` dosyasını indirip aç.
+1. [Son sürüm](../../releases/latest) sayfasından `transcript-saver-v1.0.1.zip` dosyasını indirip aç.
 2. Chrome'da `chrome://extensions` adresini aç.
 3. Sağ üstten **Geliştirici modu**nu aç.
 4. **Paketlenmemiş öğe yükle**'ye tıklayıp açtığın `transcript-saver` klasörünü seç.
@@ -203,7 +203,7 @@ AI modunda paragraflar her 30 saniyenin çevresindeki en olası cümle sınırı
 
 ### Gizlilik
 
-Transcript Saver hiçbir veri toplamaz. Sunucusu yoktur, analiz verisi göndermez. Ayarların (arayüz dili, tercih edilen altyazı dilleri, biçim, AI modu, görünüm) sadece tarayıcında saklanır.
+Transcript Saver hiçbir veri toplamaz. Sunucusu yoktur, analiz verisi göndermez. Ayarların (arayüz dili, tercih edilen altyazı dilleri, biçim, AI modu, görünüm) sadece tarayıcında saklanır. Politikanın tamamı: [Gizlilik Politikası](https://yavuzmeteafsar.github.io/transcript-saver/privacy.html#tr).
 
 ### Sorun giderme
 
