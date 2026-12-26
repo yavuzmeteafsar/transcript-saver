@@ -102,7 +102,7 @@ In AI mode, paragraph breaks are placed at the most likely sentence boundary nea
 
 ## Privacy
 
-Transcript Saver collects nothing. It has no server and sends no analytics. Your settings (interface language, preferred caption languages, format, AI mode, appearance) are stored only in your browser. Full policy: [Privacy Policy](https://yavuzmeteafsar.github.io/transcript-saver/privacy.html).
+Transcript Saver sends no data anywhere. It has no server and no analytics. The caption text of the video you pick is processed only in your browser. Your settings (interface language, preferred caption languages, format, AI mode, appearance) are stored only in your browser. Full policy: [Privacy Policy](https://yavuzmeteafsar.github.io/transcript-saver/privacy.html).
 
 ## Troubleshooting
 
@@ -203,7 +203,7 @@ AI modunda paragraflar her 30 saniyenin çevresindeki en olası cümle sınırı
 
 ### Gizlilik
 
-Transcript Saver hiçbir veri toplamaz. Sunucusu yoktur, analiz verisi göndermez. Ayarların (arayüz dili, tercih edilen altyazı dilleri, biçim, AI modu, görünüm) sadece tarayıcında saklanır. Politikanın tamamı: [Gizlilik Politikası](https://yavuzmeteafsar.github.io/transcript-saver/privacy.html#tr).
+Transcript Saver hiçbir veriyi bir yere göndermez. Sunucusu ve analiz aracı yoktur. Seçtiğin videonun altyazı metni yalnızca tarayıcında işlenir. Ayarların (arayüz dili, tercih edilen altyazı dilleri, biçim, AI modu, görünüm) sadece tarayıcında saklanır. Politikanın tamamı: [Gizlilik Politikası](https://yavuzmeteafsar.github.io/transcript-saver/privacy.html#tr).
 
 ### Sorun giderme
 
