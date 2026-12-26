@@ -11,6 +11,7 @@
 
 <p align="center">
   <a href="../../releases/latest"><img src="https://img.shields.io/github/v/release/yavuzmeteafsar/transcript-saver?label=release&color=0071e3" alt="Latest release"></a>
+  <a href="../../actions/workflows/ci.yml"><img src="https://github.com/yavuzmeteafsar/transcript-saver/actions/workflows/ci.yml/badge.svg" alt="Tests"></a>
   <img src="https://img.shields.io/badge/Chrome-Manifest%20V3-0071e3" alt="Manifest V3">
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-0071e3" alt="MIT license"></a>
 </p>
@@ -100,9 +101,11 @@ In AI mode, paragraph breaks are placed at the most likely sentence boundary nea
 | `popup.html` / `popup.js` | The popup, settings, AI mode and TXT/SRT/VTT conversion |
 | `theme.js` | Applies the saved light or dark choice before the popup draws |
 
+`python tests/e2e.py` loads the extension in Chromium against a made-up YouTube page and checks the whole path (it needs `pip install playwright` and `python -m playwright install chromium`). GitHub Actions runs it on every push. Pushing a version tag such as `v1.0.2` (matching `manifest.json`) attaches the zip, a Chrome Web Store zip and `SHA256SUMS.txt` to a draft release.
+
 ## Privacy
 
-Transcript Saver sends no data anywhere. It has no server and no analytics. The caption text of the video you pick is processed only in your browser. Your settings (interface language, preferred caption languages, format, AI mode, appearance) are stored only in your browser. Full policy: [Privacy Policy](https://yavuzmeteafsar.github.io/transcript-saver/privacy.html).
+Transcript Saver collects nothing. It has no server and sends no analytics. Your settings (interface language, preferred caption languages, format, AI mode, appearance) are stored only in your browser. Full policy: [Privacy Policy](https://yavuzmeteafsar.github.io/transcript-saver/privacy.html).
 
 ## Troubleshooting
 
@@ -201,9 +204,11 @@ Video sayfası, oynatıcının altyazı listesini zaten içinde tutar. Eklenti b
 
 AI modunda paragraflar her 30 saniyenin çevresindeki en olası cümle sınırından bölünür. Bunun için duraklara, noktalamaya ve büyük harfle başlayan cümlelere bakılır; formüllerin ortasından ve bağlaçlardan sonra bölünmez. Otomatik altyazılarda genelde noktalama olmadığı için bazı bölmeler yine cümle ortasına düşebilir.
 
+`python tests/e2e.py` eklentiyi Chromium'da uydurma bir YouTube sayfasına karşı yükler ve bütün akışı kontrol eder (`pip install playwright` ve `python -m playwright install chromium` gerekir). GitHub Actions bunu her push'ta çalıştırır. `manifest.json` ile aynı bir sürüm etiketi push etmek (ör. `v1.0.2`) zip'i, Chrome Web Store zip'ini ve `SHA256SUMS.txt` dosyasını taslak bir release'e ekler.
+
 ### Gizlilik
 
-Transcript Saver hiçbir veriyi bir yere göndermez. Sunucusu ve analiz aracı yoktur. Seçtiğin videonun altyazı metni yalnızca tarayıcında işlenir. Ayarların (arayüz dili, tercih edilen altyazı dilleri, biçim, AI modu, görünüm) sadece tarayıcında saklanır. Politikanın tamamı: [Gizlilik Politikası](https://yavuzmeteafsar.github.io/transcript-saver/privacy.html#tr).
+Transcript Saver hiçbir veri toplamaz. Sunucusu yoktur, analiz verisi göndermez. Ayarların (arayüz dili, tercih edilen altyazı dilleri, biçim, AI modu, görünüm) sadece tarayıcında saklanır. Politikanın tamamı: [Gizlilik Politikası](https://yavuzmeteafsar.github.io/transcript-saver/privacy.html#tr).
 
 ### Sorun giderme
 

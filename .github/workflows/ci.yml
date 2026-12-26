@@ -1,0 +1,26 @@
+name: Tests
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Scripts parse and the manifest is valid
+        run: |
+          for f in *.js; do node --check "$f"; done
+          python -c "import json; [json.load(open(p)) for p in ['manifest.json', '_locales/en/messages.json', '_locales/tr/messages.json']]"
+      - name: Install Playwright
+        run: |
+          pip install playwright
+          python -m playwright install --with-deps chromium
+      - name: End-to-end test against a made-up YouTube page
+        run: python tests/e2e.py

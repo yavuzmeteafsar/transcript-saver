@@ -1,0 +1,43 @@
+name: Release
+
+on:
+  push:
+    tags: ["v*"]
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check the version
+        run: |
+          version=$(python3 -c "import json; print(json.load(open('manifest.json'))['version'])")
+          if [ "${GITHUB_REF_NAME}" != "v${version}" ]; then
+            echo "::error::Tag ${GITHUB_REF_NAME} does not match version ${version} in manifest.json"
+            exit 1
+          fi
+          echo "VERSION=${version}" >> "$GITHUB_ENV"
+      - name: Scripts parse
+        run: for f in *.js; do node --check "$f"; done
+      - name: Zip
+        run: |
+          files="manifest.json bridge.js main.js popup.html popup.js theme.js icons _locales"
+          mkdir -p build/transcript-saver out
+          cp -r $files LICENSE build/transcript-saver/
+          (cd build && zip -qr "../out/transcript-saver-v${VERSION}.zip" transcript-saver)
+          cp "out/transcript-saver-v${VERSION}.zip" out/transcript-saver.zip
+          zip -qr "out/transcript-saver-v${VERSION}-webstore.zip" $files
+          (cd out && sha256sum *.zip > SHA256SUMS.txt && cat SHA256SUMS.txt)
+      - uses: softprops/action-gh-release@v2
+        with:
+          draft: true
+          name: Transcript Saver ${{ env.VERSION }}
+          files: |
+            out/transcript-saver-v${{ env.VERSION }}.zip
+            out/transcript-saver.zip
+            out/transcript-saver-v${{ env.VERSION }}-webstore.zip
+            out/SHA256SUMS.txt
