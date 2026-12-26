@@ -1,4 +1,8 @@
 {
-  "extName": { "message": "Transcript Saver" },
-  "extDesc": { "message": "Save the captions of the video you're watching as a timestamped SRT, VTT or TXT transcript" }
+  "extName": {
+    "message": "Transcript Saver"
+  },
+  "extDesc": {
+    "message": "Save the captions of the video you're watching as a timestamped TXT, SRT or VTT transcript. Download or copy in one click."
+  }
 }
