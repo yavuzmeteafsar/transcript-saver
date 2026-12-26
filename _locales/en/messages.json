@@ -1,0 +1,4 @@
+{
+  "extName": { "message": "Transcript Saver" },
+  "extDesc": { "message": "Save the captions of the video you're watching as a timestamped SRT, VTT or TXT transcript" }
+}
