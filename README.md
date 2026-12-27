@@ -10,10 +10,14 @@
 </p>
 
 <p align="center">
+  <a href="https://chromewebstore.google.com/detail/transcript-saver/lmbjoiinbdcdofpmpkmfidogooechpki"><img src="https://img.shields.io/chrome-web-store/v/lmbjoiinbdcdofpmpkmfidogooechpki?label=Chrome%20Web%20Store&color=0071e3" alt="Chrome Web Store"></a>
   <a href="../../releases/latest"><img src="https://img.shields.io/github/v/release/yavuzmeteafsar/transcript-saver?label=release&color=0071e3" alt="Latest release"></a>
-  <a href="../../actions/workflows/ci.yml"><img src="https://github.com/yavuzmeteafsar/transcript-saver/actions/workflows/ci.yml/badge.svg" alt="Tests"></a>
   <img src="https://img.shields.io/badge/Chrome-Manifest%20V3-0071e3" alt="Manifest V3">
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-0071e3" alt="MIT license"></a>
+</p>
+
+<p align="center">
+  <a href="https://chromewebstore.google.com/detail/transcript-saver/lmbjoiinbdcdofpmpkmfidogooechpki"><b>Add to Chrome from the Chrome Web Store</b></a>
 </p>
 
 <p align="center">
@@ -71,13 +75,19 @@ The popup tells you what to do when there's nothing to save yet.
 
 ## Installation
 
+### From the Chrome Web Store (recommended)
+
+Install [Transcript Saver from the Chrome Web Store](https://chromewebstore.google.com/detail/transcript-saver/lmbjoiinbdcdofpmpkmfidogooechpki) and click **Add to Chrome**. Updates arrive automatically.
+
+### Manually from a release
+
 1. Download `transcript-saver-v1.0.1.zip` from the [latest release](../../releases/latest) and unzip it.
 2. Open `chrome://extensions` in Chrome.
 3. Turn on **Developer mode** (top right).
 4. Click **Load unpacked** and select the unzipped `transcript-saver` folder.
 5. Pin the extension from the puzzle icon in the toolbar.
 
-If a video tab was already open, reload it once. A Chrome Web Store version is on the way.
+Either way, if a video tab was already open, reload it once.
 
 ## Usage
 
@@ -100,8 +110,6 @@ In AI mode, paragraph breaks are placed at the most likely sentence boundary nea
 | `bridge.js` | Connects the popup to the page |
 | `popup.html` / `popup.js` | The popup, settings, AI mode and TXT/SRT/VTT conversion |
 | `theme.js` | Applies the saved light or dark choice before the popup draws |
-
-`python tests/e2e.py` loads the extension in Chromium against a made-up YouTube page and checks the whole path (it needs `pip install playwright` and `python -m playwright install chromium`). GitHub Actions runs it on every push. Pushing a version tag such as `v1.0.2` (matching `manifest.json`) attaches the zip, a Chrome Web Store zip and `SHA256SUMS.txt` to a draft release.
 
 ## Privacy
 
@@ -181,13 +189,19 @@ Kaydedilecek bir şey yoksa pencere ne yapman gerektiğini söyler.
 
 ### Kurulum
 
+#### Chrome Web Store'dan (önerilen)
+
+[Transcript Saver'ı Chrome Web Store'dan](https://chromewebstore.google.com/detail/transcript-saver/lmbjoiinbdcdofpmpkmfidogooechpki) aç ve **Chrome'a ekle**'ye bas. Güncellemeler otomatik gelir.
+
+#### Sürüm dosyasından elle
+
 1. [Son sürüm](../../releases/latest) sayfasından `transcript-saver-v1.0.1.zip` dosyasını indirip aç.
 2. Chrome'da `chrome://extensions` adresini aç.
 3. Sağ üstten **Geliştirici modu**nu aç.
 4. **Paketlenmemiş öğe yükle**'ye tıklayıp açtığın `transcript-saver` klasörünü seç.
 5. Araç çubuğundaki yapboz simgesinden eklentiyi sabitle.
 
-Video sekmesi önceden açıksa bir kez yenile. Chrome Web Store sürümü yolda.
+İki yolda da video sekmesi önceden açıksa bir kez yenile.
 
 ### Kullanım
 
@@ -203,8 +217,6 @@ Dosyalar İndirilenler klasörüne `Video başlığı [videoId] dil.uzantı` ad�
 Video sayfası, oynatıcının altyazı listesini zaten içinde tutar. Eklenti bu listeyi sayfanın içinden okur, seçtiğin altyazıyı oynatıcının altyazı açtığında yaptığı gibi alır ve pencerede istediğin biçime çevirir. Sayfa altyazı istekleri için oynatıcı jetonu isterse, eklenti oynatıcının jeton üretmesi için altyazıyı kısa bir süre açar, sonra senin altyazı ayarını geri getirir.
 
 AI modunda paragraflar her 30 saniyenin çevresindeki en olası cümle sınırından bölünür. Bunun için duraklara, noktalamaya ve büyük harfle başlayan cümlelere bakılır; formüllerin ortasından ve bağlaçlardan sonra bölünmez. Otomatik altyazılarda genelde noktalama olmadığı için bazı bölmeler yine cümle ortasına düşebilir.
-
-`python tests/e2e.py` eklentiyi Chromium'da uydurma bir YouTube sayfasına karşı yükler ve bütün akışı kontrol eder (`pip install playwright` ve `python -m playwright install chromium` gerekir). GitHub Actions bunu her push'ta çalıştırır. `manifest.json` ile aynı bir sürüm etiketi push etmek (ör. `v1.0.2`) zip'i, Chrome Web Store zip'ini ve `SHA256SUMS.txt` dosyasını taslak bir release'e ekler.
 
 ### Gizlilik
 
